@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lumi is Team MICA’s desktop robot concept for supporting participation in special education classrooms.">
+  <meta name="theme-color" content="#f8f7f1">
+  <title>Lumi — A classroom support robot by Team MICA</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-row">
+      <a class="brand" href="#top" aria-label="Lumi by Team MICA"><span class="mark" aria-hidden="true"></span>Lumi <small>TEAM MICA</small></a>
+      <nav aria-label="Sections">
+        <a href="#story"><span lang="en">Our story</span><span lang="zh-Hans">项目缘起</span></a>
+        <a href="#classroom"><span lang="en">In the classroom</span><span lang="zh-Hans">课堂应用</span></a>
+        <a href="#plan"><span lang="en">Project plan</span><span lang="zh-Hans">项目计划</span></a>
+      </nav>
+      <button class="language" type="button" aria-label="切换为中文">中文</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span lang="en">Team MICA · Concept in development</span><span lang="zh-Hans">MICA 团队 · 概念开发中</span></p>
+        <h1 id="hero-title"><span lang="en">A classroom robot that guides each step.</span><span lang="zh-Hans">陪学生一步步参与课堂的机器人</span></h1>
+        <p class="lead"><span lang="en">Lumi is a desktop robot concept that gives students short spoken and visual cues as a classroom activity unfolds. Teachers choose when to demonstrate, repeat a prompt, or give a student more time.</span><span lang="zh-Hans">Lumi 是一款桌面机器人概念设计。它在课堂活动进行中提供简短的语音和视觉提示，由教师决定何时示范、重复提示或给学生更多时间。</span></p>
+        <a class="cta" href="#classroom"><span lang="en">See a classroom example</span><span lang="zh-Hans">看看课堂怎么用</span></a>
+      </div>
+      <figure class="hero-image">
+        <img src="assets/lumi-concept.webp" alt="Concept rendering of Lumi, a rounded teal desktop robot with a friendly screen face." width="843" height="827" fetchpriority="high">
+        <figcaption><span lang="en">Lumi concept rendering</span><span lang="zh-Hans">Lumi 概念设计图</span></figcaption>
+      </figure>
+    </section>
+
+    <section id="story" class="band">
+      <div class="shell editorial">
+        <div>
+          <p class="eyebrow"><span lang="en">Our story</span><span lang="zh-Hans">项目缘起</span></p>
+          <h2><span lang="en">One lesson, different kinds of support</span><span lang="zh-Hans">同一节课，不同的支持需求</span></h2>
+        </div>
+        <p><span lang="en">During visits to a special education school in Meizhou, Guangdong, our team saw that students working on the same activity could need different prompts at different moments. Some were ready to try. Others needed to see the next step again. We began designing Lumi to help teachers make those steps easier to follow during a lesson.</span><span lang="zh-Hans">我们在广东梅州走访特殊教育学校时发现，即使在做同一项活动，学生也可能在不同环节需要不同的帮助。有的学生已经准备好动手，有的还需要再看一遍示范。我们因此开始设计 Lumi，帮助教师在课堂活动进行中把每一步讲得更清楚。</span></p>
+      </div>
+    </section>
+
+    <section id="classroom" class="shell room">
+      <p class="eyebrow"><span lang="en">Illustrated classroom example</span><span lang="zh-Hans">课堂使用示例</span></p>
+      <h2><span lang="en">Count and match with Lumi</span><span lang="zh-Hans">和 Lumi 一起数数、配对</span></h2>
+      <div class="demo">
+        <div class="demo-art">
+          <div class="cubes" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="cards" aria-hidden="true"><b>2</b><b class="chosen">3</b><b>4</b></div>
+          <p><span lang="en">Count the blocks, then choose a number.</span><span lang="zh-Hans">数一数积木，再选数字卡。</span></p>
+        </div>
+        <ol class="steps">
+          <li><h3><span lang="en">Show the task</span><span lang="zh-Hans">说明任务</span></h3><p><span lang="en">Lumi shows the blocks and asks the student to count them.</span><span lang="zh-Hans">Lumi 展示积木，并请学生数一数。</span></p></li>
+          <li><h3><span lang="en">Prompt and wait</span><span lang="zh-Hans">给出提示，等待回应</span></h3><p><span lang="en">The teacher can replay a cue. The student can point, move the blocks, or respond in a familiar way.</span><span lang="zh-Hans">教师可以重播提示。学生可以指认、移动积木，或用自己熟悉的方式回应。</span></p></li>
+          <li><h3><span lang="en">Give feedback</span><span lang="zh-Hans">回应并回顾</span></h3><p><span lang="en">Lumi can recap the answer or replay the example before another try.</span><span lang="zh-Hans">Lumi 可以回顾答案，也可以再演示一遍，让学生重新尝试。</span></p></li>
+        </ol>
+      </div>
+      <div class="hardware">
+        <img src="assets/lumi-base.webp" alt="Concept view of Lumi’s proposed suction base." width="607" height="459" loading="lazy">
+        <div>
+          <h3><span lang="en">Designed for a classroom desk</span><span lang="zh-Hans">为课堂桌面设计</span></h3>
+          <p><span lang="en">The proposed design uses a screen and speaker for cues, physical buttons for teacher control, and a suction base to help keep Lumi in place. We plan to explore limited microphone input and AI-assisted selection of teacher-approved prompts.</span><span lang="zh-Hans">概念方案包括用于提示的屏幕和扬声器、供教师操作的实体按钮，以及帮助设备固定在桌面的吸盘底座。我们也计划探索有限的麦克风输入，以及用 AI 从教师审核过的提示中选择合适的一条。</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="plan" class="plan">
+      <div class="shell">
+        <p class="eyebrow"><span lang="en">Project plan</span><span lang="zh-Hans">项目计划</span></p>
+        <h2><span lang="en">From concept to classroom pilot</span><span lang="zh-Hans">从概念设计到课堂试测</span></h2>
+        <ol class="milestones">
+          <li><p class="state"><span lang="en">Completed</span><span lang="zh-Hans">已完成</span></p><h3><span lang="en">Observe and design</span><span lang="zh-Hans">走访与概念设计</span></h3><p><span lang="en">School visits informed the concept model and a first counting activity.</span><span lang="zh-Hans">根据学校走访形成 Lumi 概念设计，并拟定一项数数活动。</span></p></li>
+          <li><p class="state"><span lang="en">Next</span><span lang="zh-Hans">下一步</span></p><h3><span lang="en">Build and refine</span><span lang="zh-Hans">制作和调整原型</span></h3><p><span lang="en">Build a working prototype for one activity. Check setup, controls, and desk stability with teacher feedback.</span><span lang="zh-Hans">制作能辅助一项完整活动的原型，结合教师反馈检查准备流程、操作方式和桌面稳定性。</span></p></li>
+          <li><p class="state"><span lang="en">Planned</span><span lang="zh-Hans">拟开展</span></p><h3><span lang="en">Evaluate participation</span><span lang="zh-Hans">观察课堂参与</span></h3><p><span lang="en">With approval and participant permissions, compare observable task participation during usual instruction and during usual instruction with Lumi.</span><span lang="zh-Hans">取得所需审批和参与同意后，比较常规教学及加入 Lumi 辅助时，学生在任务中的可观察参与表现。</span></p></li>
+        </ol>
+        <p class="cost"><strong>¥500</strong> <span lang="en">Approximate build-cost target per unit. Component and assembly costs still need to be verified.</span><span lang="zh-Hans">单台制造成本目标约为 500 元，仍需核算零部件和组装成本。</span></p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell footer-row"><span class="brand"><span class="mark" aria-hidden="true"></span>Lumi <small>TEAM MICA</small></span><span><span lang="en">Conrad Challenge · Innovation Stage</span><span lang="zh-Hans">康莱德挑战赛 · 创新阶段</span></span></div></footer>
+</body>
+</html>
